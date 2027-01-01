@@ -1,0 +1,40 @@
+{
+  "item": {
+    "id": "com.ZiChuchen.WristStore",
+    "restype": "quick_app",
+    "name": "腕上应用市场",
+    "description": "# 腕上应用市场（WristStore）\n\n专为小米 / REDMI 智能手表打造的快应用商店，界面参照电子书样式并针对多档屏幕尺寸（192×490 ~ 480×480）适配。\n\n**当前功能**\n- 快应用浏览、分类、搜索与安装，支持检测更新与本地安装包管理；\n- 多镜像源切换与自定义镜像，安装后自动清理 rpk 可选；\n- 存储查看与一键清理，推荐缓存轻量化以节省手表内存；\n- 基于 AstroLink 的蓝牙直传分享，可在两台手表间收发已安装应用；\n- 内置分享、扩展功能、显示设置与关于页面。\n\n**未来期望**\n- 提供 **Canopus 安装**能力：支持在腕上直接发现、安装与管理 Canopus 模块；\n- 提供 **表盘安装**能力：支持浏览与安装表盘资源；\n- 逐步将腕上应用市场打造为统一的手表资源入口，覆盖快应用、Canopus 模块与表盘。\n\n> 注：Canopus 安装与表盘安装为后续规划功能，当前版本仅支持快应用。",
+    "preview": [
+      "media/cover.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "ZiChuchen",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "作者 GitHub",
+      "url": "https://github.com/Zi-Chuchen",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.75",
+      "file_name": "downloads/com.ZiChuchen.WristStore-1.0.75-xmrw6.rpk",
+      "versionCode": 76
+    }
+  },
+  "ext": {
+    "i18n": {
+      "zh-CN": {
+        "description": "专为小米 / REDMI 智能手表打造的快应用商店：多屏适配、分类与搜索、多镜像源、存储清理、本地安装与基于 AstroLink 的蓝牙直传分享。当前支持快应用安装；未来期望提供 Canopus 安装与表盘安装，逐步成为覆盖快应用、Canopus 模块与表盘的腕上统一资源入口。"
+      }
+    }
+  }
+}
